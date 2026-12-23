@@ -1,0 +1,25 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For the all-one input the outputs at codes six, five and three have signs plus, minus and plus. Outputs differing in zero, two or three bits contribute zero.",
+      "clause": "s5-01",
+      "conclusion": "The three signed terms on the right match the three Pauli words. For the all-zero input the nonzero outputs are codes one, two and four, each with coefficient one.",
+      "definitions": "The little-endian code assigns the first physical bit weight one, the second weight two and the third weight four. Each row of the table uses that same coding.",
+      "dependencies": "Each summand is the printed tensor word acting on a computational basis vector. Matrix multiplication or an unproved property of W states is unnecessary.",
+      "hypotheses": "The only extra conventions are the printed X flip and Z sign on the earlier physical factors. The integer scalar entries agree exactly with their embeddings into the complex field.",
+      "nonvacuity": "There are exactly eight inputs and eight outputs; a table mismatch at any pair would refute the quantified equality, including a wrong zero entry.",
+      "quantifiers": "Every ordered pair of three-bit strings is quantified, so all eight columns and every coordinate of each are compared.",
+      "scope_and_credit": "Credit Li and Wang for the specific signed table and Pauli generator, and Miyake and Briegel for the earlier W-basis construction in their Table I.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "b83de8f9c72e818cdb696a1a4843836d2b051bf198869a24625c268069486e23",
+  "repository": "lean4human/L4H-20261223-203826-7AE2-LiWangThreeQubitBasisTable",
+  "reviewer_operation": "site-review-EOO0vQNfOmoSJcUNvq8wATL59pfhJtvZXRf8FvCZ5Oo",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The single clause covers the entire finite table: the source has eight columns indexed by bit triples and eight coordinate rows. An arbitrary source column and arbitrary coordinate in the target compare all 64 entries, including the zero entries and signs.",
+  "source_digest": "966d3c1457595eaf2cc5c0727bbd4608b3403cbf39cad52b00bf4031189939bd",
+  "target_id": "proposition"
+}
