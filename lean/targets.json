@@ -9,5 +9,34 @@
   "harness_revision": "c3cc674c329f4bbd68aeccbe70e4f853dbaeba06",
   "repository": "lean4human/L4H-20261223-203826-7AE2-LiWangThreeQubitBasisTable",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "e59559555d8daeaab03aceac1b1c50734c35df86edcd5c30a3ac1b6b33ab2a47",
+      "source": {
+        "revision": "cf46167f0ff7f25a7881985afd80d765cc26f6f1",
+        "path": "README.md",
+        "sha256": "966d3c1457595eaf2cc5c0727bbd4608b3403cbf39cad52b00bf4031189939bd",
+        "authors": [
+          "Mao-Sheng Li",
+          "Yan-Ling Wang"
+        ],
+        "locator": "§5 pp. 7–8, three-qubit Pauli sum and table",
+        "prior_credit": "Li and Wang give this Pauli sum and table. Miyake and Briegel give earlier three-qubit W-basis geometry with a different signed representative."
+      },
+      "reading": {
+        "en": {
+          "statement": "The prescribed eight labelled integer columns are the columns of the source's three-qubit signed Pauli sum.",
+          "title": "The signed three-qubit W basis table",
+          "value": "The coefficient identity matches the paper's eight vectors entry by entry."
+        },
+        "zh": {
+          "statement": "八个有标签整数列与原文的三比特带符号 Pauli 算符和的列逐项相同。",
+          "title": "三量子比特广义 W 基的有符号表",
+          "value": "逐项核对原文八个向量的坐标。"
+        }
+      }
+    }
+  }
 }
